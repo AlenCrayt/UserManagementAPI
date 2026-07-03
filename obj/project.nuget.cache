@@ -1,0 +1,24 @@
+{
+  "version": 2,
+  "dgSpecHash": "InEc8JiYBjM=",
+  "success": true,
+  "projectFilePath": "C:\\Users\\Drake\\Documents\\proyectos_software\\C#\\UserManagementAPI\\UserManagementAPI.csproj",
+  "expectedPackageFiles": [
+    "C:\\Users\\Drake\\.nuget\\packages\\microsoft.aspnetcore.openapi\\10.0.7\\microsoft.aspnetcore.openapi.10.0.7.nupkg.sha512",
+    "C:\\Users\\Drake\\.nuget\\packages\\microsoft.openapi\\2.0.0\\microsoft.openapi.2.0.0.nupkg.sha512"
+  ],
+  "logs": [
+    {
+      "code": "NU1903",
+      "level": "Warning",
+      "message": "Package 'Microsoft.OpenApi' 2.0.0 has a known high severity vulnerability, https://github.com/advisories/GHSA-v5pm-xwqc-g5wc",
+      "projectPath": "C:\\Users\\Drake\\Documents\\proyectos_software\\C#\\UserManagementAPI\\UserManagementAPI.csproj",
+      "warningLevel": 1,
+      "filePath": "C:\\Users\\Drake\\Documents\\proyectos_software\\C#\\UserManagementAPI\\UserManagementAPI.csproj",
+      "libraryId": "Microsoft.OpenApi",
+      "targetGraphs": [
+        "net10.0"
+      ]
+    }
+  ]
+}
